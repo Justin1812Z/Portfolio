@@ -12,7 +12,7 @@ export const Hero = () => {
           I&apos;m a Junior Developer at OneCloud, where I build and test
           features for products approaching launch. I use Claude Code to
           accelerate development of Python backend and React frontend
-          projects, and I&apos;m focused on growing as a backend engineer.
+          projects, and I&apos;m focused on growing as a software engineer.
         </p>
         <a href="mailto:jlzitel@gmail.com" className={styles.contactBtn}>
           Contact Me

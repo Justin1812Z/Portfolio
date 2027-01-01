@@ -2,7 +2,7 @@
   {
     "title": "Avalysium",
     "imageSrc": "projects/project.png",
-    "description": "A dungeon master's toolkit for my homebrew D&D campaign: interactive encounter maps with guard vision cones, patrol routes, and undo, driven by a pure rules engine, plus a campaign wiki that auto-links every character, place, and faction by name. A DM/player view toggle hides secrets.",
+    "description": "A DM toolkit for my homebrew D&D campaign: interactive encounter maps with guard vision cones and patrol routes, plus a wiki that auto-links every character, place, and faction.",
     "skills": ["JavaScript", "SVG", "Python"],
     "demo": "https://avalysium-map.pages.dev/"
   },
