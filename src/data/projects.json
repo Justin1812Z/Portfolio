@@ -2,8 +2,9 @@
   {
     "title": "Avalysium",
     "imageSrc": "projects/project.png",
-    "description": "A DM toolkit for my homebrew D&D campaign: interactive encounter maps with guard vision cones and patrol routes, plus a wiki that auto-links every character, place, and faction.",
-    "skills": ["JavaScript", "SVG", "Python"],
+    "description": "An interactive world map for my D&D campaign: players explore towns, drill into city maps, follow the story on a timeline, and search the lore, items, and quests.",
+    "skills": ["JavaScript", "Leaflet", "CSS"],
+    "status": "In progress",
     "demo": "https://avalysium-map.pages.dev/"
   },
   {

@@ -12,8 +12,29 @@
   justify-content: space-between;
 }
 
-.image {
+/* Positioning context for the status badge. The badge is absolutely
+   positioned, so it overlays the image and never changes the card's size. */
+.imageWrapper {
+  position: relative;
   margin-bottom: 26px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+}
+
+.status {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+  background: var(--color-primary);
+  border-radius: 100px;
+  padding: 4px 12px;
+  box-shadow: 0 2px 8px rgba(4, 21, 45, 0.6);
 }
 
 .title {

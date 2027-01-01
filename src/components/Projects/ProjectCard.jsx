@@ -4,16 +4,19 @@ import styles from "./ProjectCard.module.css";
 import { getImageUrl } from "../../utils";
 
 export const ProjectCard = ({
-  project: { title, imageSrc, description, skills, demo, source },
+  project: { title, imageSrc, description, skills, demo, source, status },
 }) => {
   return (
     <div className={styles.container}>
       <div className={styles.content}>
-        <img
-          src={getImageUrl(imageSrc)}
-          alt={`Screenshot of the ${title} project`}
-          className={styles.image}
-        />
+        <div className={styles.imageWrapper}>
+          <img
+            src={getImageUrl(imageSrc)}
+            alt={`Screenshot of the ${title} project`}
+            className={styles.image}
+          />
+          {status && <span className={styles.status}>{status}</span>}
+        </div>
         <h3 className={styles.title}>{title}</h3>
         <p className={styles.description}>{description}</p>
       </div>
