@@ -1,5 +1,12 @@
 [
   {
+    "title": "Avalysium",
+    "imageSrc": "projects/project.png",
+    "description": "A dungeon master's toolkit for my homebrew D&D campaign: interactive encounter maps with guard vision cones, patrol routes, and undo, driven by a pure rules engine, plus a campaign wiki that auto-links every character, place, and faction by name. A DM/player view toggle hides secrets.",
+    "skills": ["JavaScript", "SVG", "Python"],
+    "demo": "https://avalysium-map.pages.dev/"
+  },
+  {
     "title": "Instant Quiz",
     "imageSrc": "projects/project.png",
     "description": "Capstone project: a five-person Agile team built this full-stack app that uses web scraping to turn past quizzes and tests into a flashcard database, making study sets quick to create.",
